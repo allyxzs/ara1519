@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "label": "Screenshot checkout",
+      "content": "checkout-page-bytes-example-001",
+      "captured_at": "2026-12-18T10:00:00",
+      "source": "phone"
+    },
+    {
+      "label": "Receipt email",
+      "content": "receipt-email-text-example-002",
+      "captured_at": "2026-12-18T10:05:00",
+      "source": "mailbox"
+    },
+    {
+      "label": "Chat export",
+      "content": "chat-export-example-003",
+      "captured_at": "2026-12-18T10:10:00",
+      "source": "chat app"
+    }
+  ]
+}
